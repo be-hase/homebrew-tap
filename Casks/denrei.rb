@@ -1,6 +1,6 @@
 cask "denrei" do
-  version "0.2.7,13"
-  sha256 "e1ff89e0db2405728b3c6c5a29f1058aadf1769899fecdba483655582ad73192"
+  version "0.2.8,14"
+  sha256 "ee8bec77f4560673e5aee945f8cf91965d96e53c6b4534583e1e3d076b90a456"
 
   url "https://github.com/be-hase/denrei/releases/download/v#{version.csv.first}/denrei-mac-#{version.csv.first}.zip"
   name "denrei for Mac"
