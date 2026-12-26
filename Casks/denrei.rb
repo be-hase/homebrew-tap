@@ -1,9 +1,9 @@
 cask "denrei" do
-  version "0.2.9,15"
-  sha256 "cbae01746dc99cca029503332f043de17fd33ceb23671cbcec5dbc2dd34320f8"
+  version "0.2.10,16"
+  sha256 "deef9dda3fb8dc30705a604c0a58aa8a97ce547f9637c17d573590b784bae1e2"
 
   url "https://github.com/be-hase/denrei/releases/download/v#{version.csv.first}/denrei-mac-#{version.csv.first}.zip"
-  name "denrei for Mac"
+  name "Denrei"
   desc "Remote control for Claude Code and Codex sessions from your phone"
   homepage "https://denrei.hsbrysk.dev/"
 
@@ -21,12 +21,12 @@ cask "denrei" do
   # macOS 26 (Tahoe) or later.
   depends_on macos: :tahoe
 
-  app "denrei for Mac.app"
+  app "Denrei.app"
 
   # Quitting the app stops the daemon it runs.
   uninstall quit: "io.github.be-hase.denrei.mac"
 
-  # denrei's own data, configuration and logs, and the app's preferences and caches. The host
+  # Denrei's own data, configuration and logs, and the app's preferences and caches. The host
   # keys in the login keychain (the items "denrei host_sign" and "denrei host_box") can't be
   # removed this way: delete them in Keychain Access.
   zap trash: [
