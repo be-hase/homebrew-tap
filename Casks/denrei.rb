@@ -1,10 +1,10 @@
 cask "denrei" do
-  version "0.2.8,14"
-  sha256 "ee8bec77f4560673e5aee945f8cf91965d96e53c6b4534583e1e3d076b90a456"
+  version "0.2.9,15"
+  sha256 "cbae01746dc99cca029503332f043de17fd33ceb23671cbcec5dbc2dd34320f8"
 
   url "https://github.com/be-hase/denrei/releases/download/v#{version.csv.first}/denrei-mac-#{version.csv.first}.zip"
   name "denrei for Mac"
-  desc "Remote control for Claude Code and Codex sessions from an iPhone"
+  desc "Remote control for Claude Code and Codex sessions from your phone"
   homepage "https://denrei.hsbrysk.dev/"
 
   # The highest build number, with its version, as the cask's version has them.
